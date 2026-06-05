@@ -349,7 +349,7 @@ This project completed two layers of progress. First, we built and evaluated a f
 
 ## Team Contribution
 
-- Guo Yuchen, 23307130413: early project design and problem framing; helped define the risk-focused 2D generation setting and the initial workflow direction.
-- Qiu Junbo, 23300240028: finalized the system design, implemented the core pipeline and provider-switching backend, ran the final Ark experiments, analyzed the results, and integrated the final report.
+- Guo Yuchen, 23307130413: early project design, problem framing, and core code implementation; helped define the risk-focused 2D generation setting and build the initial workflow direction.
+- Qiu Junbo, 23300240028: finalized the system design, coordinated the final image-provider setup and experiment configuration, ran the final Ark experiments, analyzed the results, and integrated the final report.
 - Chen Jiazhi, 23307130439: drafted report materials, organized the method and experiment descriptions, and helped refine references and result discussion.
 - Wang Zexuan, 23307110265: prepared the presentation deck, selected visual showcase materials, and organized the defense narrative around method innovation and experimental results.

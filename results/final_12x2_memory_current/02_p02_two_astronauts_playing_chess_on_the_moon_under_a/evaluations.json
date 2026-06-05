@@ -1,0 +1,24 @@
+[
+  {
+    "variant_name": "risk_aware_primary",
+    "alignment_score": 5.0,
+    "detail_score": 5.0,
+    "composition_score": 3.0,
+    "total_score": 13.0,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/02_p02_two_astronauts_playing_chess_on_the_moon_under_a/generated/02_risk_aware_primary.png"
+    ]
+  },
+  {
+    "variant_name": "baseline_clean",
+    "alignment_score": 5.0,
+    "detail_score": 3.12,
+    "composition_score": 3.0,
+    "total_score": 11.12,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/02_p02_two_astronauts_playing_chess_on_the_moon_under_a/generated/01_baseline_clean.png"
+    ]
+  }
+]

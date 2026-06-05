@@ -1,0 +1,26 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses Constraints: Keep all subjects visible, distinct, and clearly separated. Bind each color, accessory, and action to the correct subject without swapping props or clothing. Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations. Keep the glasses clearly visible on the correct subject's face and do not drop or relocate them. Keep both subjects side by side on the same plane with similar scale. Keep the umbrella clearly held by the correct subject and large enough to read as functional rain protection.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: multi_subject_confusion, attribute_binding_error, interaction_object_ambiguity, spatial_relation_ambiguity.",
+    "target_risks": [
+      "multi_subject_confusion",
+      "attribute_binding_error",
+      "interaction_object_ambiguity",
+      "spatial_relation_ambiguity"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": [
+      "mem_side_by_side_binding",
+      "mem_object_visibility_umbrella"
+    ]
+  }
+]

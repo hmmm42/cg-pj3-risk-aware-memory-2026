@@ -1,0 +1,175 @@
+\documentclass{article}
+\usepackage{iclr2026_conference,times}
+\input{math_commands.tex}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{url}
+
+\iclrfinalcopy
+
+\title{Risk-Aware Multi-Agent Prompt Optimization with Lightweight Memory for Text-to-Image Generation}
+
+\author{
+Guo Yuchen, 23307130413 \\
+Qiu Junbo, 23300240028 \\
+Chen Jiazhi, 23307130439 \\
+Wang Zexuan, 23307110265 \\
+Computer Graphics Project 3, 2D Generation
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This project studies how to make text-to-image generation more controllable through an agentic prompt optimization workflow. Instead of directly sending a raw prompt to an image model, the system first parses the prompt, detects likely failure modes, recalls reusable correction strategies from a lightweight memory store, rewrites the prompt with targeted constraints, and then generates images for comparison with a baseline branch. The implemented system includes a rule-based parser, a memory agent backed by a compact strategy library, a risk-aware rewriter, a provider-switchable image backend, and a human review pipeline. We designed a 12-prompt benchmark covering multi-subject confusion, attribute binding, spatial ambiguity, interaction-object ambiguity, indoor-outdoor boundary ambiguity, and celestial scale realism. In the final 12 x 2 real-image experiment, human evaluation preferred the risk-aware + memory result on 9 prompts and the baseline on 3 prompts. Code and selected artifacts are available at \url{https://github.com/hmmm42/cg-pj3-risk-aware-memory-2026}.
+\end{abstract}
+
+\section{Introduction}
+
+Text-to-image models can produce visually impressive images, but they remain unreliable on prompts with multiple entities, coupled attributes, explicit spatial relations, strong style requests, or action-critical objects. Common failures include subject merging, missing subjects, wrong color or accessory binding, distorted spatial relations, over-stylization, weak interaction objects such as books and chessboards, and physically implausible scene details such as indoor rain leakage or an oversized Earth in a Moon scene.
+
+For this course project, the goal is not to train a new image model. The goal is to design an Agent + Computer Graphics workflow that makes image generation more interpretable and controllable. We therefore focus on prompt-risk diagnosis, targeted prompt rewriting, memory-based strategy reuse, and human evaluation over paired outputs.
+
+\section{Related Work}
+
+This project is related to three lines of work discussed in the course. First, recent agent-based graphics systems use planning, decomposition, feedback, and tool calls to make visual generation more controllable. Course examples such as GenPilot, Paper2Poster, LL3M, and AniMaker show that agent workflows can improve generation by turning a broad visual task into smaller reasoning or editing steps.
+
+Second, prompt optimization and prompt rewriting methods improve image generation without retraining the model. Our work follows this practical direction, but focuses on interpretable visual failure modes rather than generic prompt embellishment.
+
+Third, memory-augmented agents reuse prior successful behaviors. Our memory module is deliberately lightweight: it stores explicit correction strategies for recurring image-generation failures, such as indoor rain leakage, incorrect object ownership, and unrealistic Moon-Earth scale.
+
+\section{Main Contributions}
+
+This project contributes four concrete ideas. First, it introduces a risk-aware multi-agent prompt optimization workflow: the system predicts prompt-level risk labels before rewriting, so the optimized branch is driven by likely failure modes instead of a generic rewrite template. Second, it uses failure-driven constraint refinement: when real generated images expose recurring errors, those observations are converted into risk labels or more specific rewriting rules. Third, it implements lightweight memory-based strategy reuse: previously useful correction strategies can be recalled by risk labels, keywords, objects, or relations. Fourth, it adds object-aware and realism-aware control for interaction-critical objects and physically sensitive scenes.
+
+\section{Method}
+
+\subsection{Pipeline}
+
+The final pipeline is:
+\begin{center}
+\texttt{raw prompt -> parse -> detect risks -> recall memory -> rewrite -> generate -> evaluate -> human review}
+\end{center}
+
+Its main modules are:
+\begin{itemize}
+    \item \textbf{ParserAgent}: extracts prompt structure and predicts risk labels.
+    \item \textbf{MemoryAgent}: recalls reusable guidance from a lightweight strategy store.
+    \item \textbf{RewriterAgent}: builds baseline and risk-aware prompt variants.
+    \item \textbf{GeneratorAgent}: renders images through the selected image provider.
+    \item \textbf{EvaluatorAgent}: provides lightweight heuristic organization.
+    \item \textbf{manual\_review.csv}: records the final human judgment.
+\end{itemize}
+
+\subsection{Risk Labels}
+
+The current system uses explicit risk categories, including \texttt{multi\_subject\_confusion}, \texttt{attribute\_binding\_error}, \texttt{interaction\_object\_ambiguity}, \texttt{spatial\_relation\_ambiguity}, \texttt{celestial\_scale\_realism\_error}, \texttt{indoor\_outdoor\_boundary\_ambiguity}, \texttt{style\_content\_conflict}, and \texttt{detail\_under\_specification}. These labels are generated by heuristics rather than an LLM parser, but they are sufficient for targeted rewriting behavior in the current benchmark.
+
+\subsection{Risk-Aware Rewriting and Memory}
+
+The baseline prompt is kept unchanged for comparison. The optimized branch adds explicit controls tied to detected risks. Typical controls include keeping multiple subjects visible and distinct, preventing colors or props from being swapped, preserving front/back and side-by-side relations, keeping action-defining objects readable, constraining Earth size in Moon scenes, and keeping rain outside indoor scenes unless requested.
+
+To avoid treating each correction as an isolated patch, we add a lightweight memory module. The memory store contains reusable strategy entries, each with trigger conditions such as risk labels, keywords, interaction objects, or spatial relations. When a new prompt is parsed, the memory agent recalls matching entries and injects their guidance into the rewritten prompt. The current memory is intentionally compact and explicit, making strategy reuse interpretable.
+
+\section{Implementation}
+
+The benchmark contains 12 prompts in \texttt{data/prompts.json}. They are chosen to cover risk categories rather than to maximize aesthetic diversity: multi-subject interaction, attribute binding, spatial relations, indoor scenes, poster-like prompts, advertisement layouts, and celestial scenes requiring physical plausibility.
+
+The project uses a provider-switchable image generation backend. The final memory-current experiment is configured for Volcengine Ark Seedream with \texttt{PJ3\_IMAGE\_PROVIDER=ark}, \texttt{ARK\_IMAGE\_MODEL=doubao-seedream-5-0-260128}, and image size \texttt{2048x2048}. Each run exports generated images, parse results, memory recall traces, rewritten prompt variants, summary files, and human review sheets.
+
+\section{Experimental Setup}
+
+The main full experiment compares the original prompt baseline against one risk-aware + memory rewrite for each prompt. Each prompt is evaluated with exactly two variants, producing 24 real generated images in total. The final output folder is \texttt{results/final\_12x2\_memory\_current}.
+
+The automatic evaluator is only heuristic. Final judgment is based on human inspection. For each prompt, we compare semantic correctness, object-role grounding, spatial layout fidelity, and overall scene plausibility. Before the final full run, smaller follow-up runs were used to debug memory triggers and prompt wording. These runs helped simplify the optimized prompt format and verify memory entries such as lunar Earth-scale control, chessboard realism, umbrella grounding, and lantern visibility.
+
+\section{Experimental Results}
+
+\subsection{Main 12 x 2 Result}
+
+Table~\ref{tab:main-results} summarizes the human preference result. Risk-aware + memory is preferred on 9 prompts and baseline is preferred on 3 prompts. This is a clear improvement on the risk-focused benchmark, although the method is not universally better.
+
+\begin{table}[h]
+\centering
+\caption{Human preference summary for the final memory-current experiment.}
+\label{tab:main-results}
+\begin{tabular}{lcc}
+\toprule
+Branch & Preferred prompts & Share \\
+\midrule
+Risk-aware + memory & 9 & 75\% \\
+Baseline & 3 & 25\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{../results/final_12x2_memory_current/contact_sheet_12x2.png}
+\caption{Contact sheet from the final 12 x 2 experiment. Each prompt contains a baseline output and a risk-aware + memory output.}
+\label{fig:contact-sheet}
+\end{figure}
+
+\subsection{Success and Failure Patterns}
+
+The risk-aware method is especially helpful when the prompt involves multiple subjects with different roles, multiple colors or accessories that must bind correctly, action-defining objects that must remain visible, explicit spatial relations, or physically motivated realism constraints. Representative success cases include the lunar chess scene, the boat beneath a crystal arch, the robot-cat-umbrella prompt, the young mage with floating lantern, the scientist with a glass sphere, and the perfume advertisement.
+
+The baseline remains stronger on prompts where the optimized prompt becomes less natural, less atmospheric, or less visually disciplined. Representative baseline wins include the rainy cafe fox, the floating tree city, and the Kyoto travel poster. These results indicate that explicit control can improve correctness while sometimes weakening elegance, atmosphere, or visual finish.
+
+\subsection{Memory-Specific Observations}
+
+The memory module is best validated by comparing the refined memory-aware branch against earlier risk-aware behavior. The clearest positive cases are: \texttt{p02}, where \texttt{mem\_lunar\_earth\_scale} and \texttt{mem\_chessboard\_realism} improve Earth scale and chessboard readability; \texttt{p04}, where side-by-side binding and umbrella grounding improve object ownership; and \texttt{p09}, where fixing the floating-lantern trigger restores a more faithful mage-lantern composition. Mixed cases remain on prompts where the original baseline already has strong style or layout.
+
+\section{Case Studies}
+
+\textbf{Indoor-outdoor boundary.} For the prompt ``A red fox reading a book in a rainy cafe, watercolor illustration'', the baseline had stronger atmosphere, while the optimized branch improved book visibility and weather-boundary control. The final judgment still preferred baseline because it looked more natural overall.
+
+\textbf{Celestial scale realism.} For the lunar chess prompt, the baseline produced a visually strong scene but made Earth too large. The optimized branch constrained Earth to appear distant and preserved a more readable physical chessboard, leading to a risk-aware preference.
+
+\textbf{Attribute binding.} For the robot, umbrella, cat, and glasses prompt, the optimized branch more clearly separated subjects and bound each prop to the intended subject.
+
+\section{Discussion and Limitations}
+
+The final results support three conclusions. First, risk-aware prompt optimization is genuinely useful on semantically risky prompts, especially those involving multiple subjects, coupled attributes, spatial relations, and realism-sensitive objects. Second, more control is not always better: explicit constraints can improve semantic correctness while reducing atmosphere or visual polish. Third, implementation details matter. Prompt formulation quality, trigger coverage, and guidance deduplication significantly affect whether the optimization branch helps or over-constrains the image.
+
+The current system also has limitations. The parser is rule-based rather than LLM-driven, the automatic evaluator cannot truly read images, optimized prompts can still become verbose, and the benchmark remains small. Therefore, the project demonstrates a useful and interpretable method, but not a universal replacement for direct prompting.
+
+\section{Conclusion}
+
+This project completes a method-oriented Agent + Computer Graphics workflow for 2D text-to-image generation. The system identifies concrete failure modes, turns them into explicit control rules, recalls reusable correction strategies through lightweight memory, and compares optimized outputs against a baseline. The final memory-current experiment ends in a 9:3 preference split in favor of the risk-aware + memory branch. Beyond the numeric result, the key contribution is methodological: the project shows how visual error analysis, prompt-risk diagnosis, and lightweight memory can be composed into a controllable generation pipeline.
+
+\section*{Team Contribution}
+
+\begin{itemize}
+    \item \textbf{Guo Yuchen, 23307130413}: early project design and problem framing; helped define the risk-focused 2D generation setting and the initial workflow direction.
+    \item \textbf{Qiu Junbo, 23300240028}: finalized the system design, implemented the core pipeline and provider-switching backend, ran the final Ark experiments, analyzed the results, and integrated the final report.
+    \item \textbf{Chen Jiazhi, 23307130439}: drafted report materials, organized the method and experiment descriptions, and helped refine references and result discussion.
+    \item \textbf{Wang Zexuan, 23307110265}: prepared the presentation deck, selected visual showcase materials, and organized the defense narrative around method innovation and experimental results.
+\end{itemize}
+
+\begin{thebibliography}{9}
+
+\bibitem[Computer Graphics Course Staff(2026)]{course-slides}
+Computer Graphics Course Staff.
+\newblock Project 3 instruction slides, 2026.
+
+\bibitem[ICLR(2026)]{iclr-template}
+ICLR.
+\newblock ICLR Master Template.
+\newblock \url{https://github.com/ICLR/Master-Template/}.
+
+\bibitem[Volcengine Ark(2026)]{ark-doc}
+Volcengine Ark.
+\newblock Seedream image generation documentation.
+\newblock \url{https://www.volcengine.com/docs/82379/1541523}.
+
+\bibitem[Course Examples(2026)]{course-examples}
+Course examples.
+\newblock GenPilot, Paper2Poster, LL3M, and AniMaker case studies referenced in the course slides.
+
+\end{thebibliography}
+
+\end{document}

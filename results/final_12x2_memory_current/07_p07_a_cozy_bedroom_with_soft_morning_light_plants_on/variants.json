@@ -1,0 +1,20 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi Constraints: Add a few concrete details while keeping the original scene intact.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: detail_under_specification.",
+    "target_risks": [
+      "detail_under_specification"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": []
+  }
+]

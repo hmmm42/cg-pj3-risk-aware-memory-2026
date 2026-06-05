@@ -1,0 +1,26 @@
+[
+  {
+    "variant_name": "baseline_clean",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+    "output_path": "results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/01_baseline_clean.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 1,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/01_baseline_clean_response.json"
+    }
+  },
+  {
+    "variant_name": "risk_aware_primary",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration Constraints: Keep weather outside indoor spaces unless the prompt explicitly asks for indoor rain or water. Preserve the requested style without sacrificing subject identity or scene fidelity. Show rain outside the window or doorway and keep the indoor floor dry. Keep the book clearly visible in the hands so the reading action is unmistakable.",
+    "output_path": "results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/02_risk_aware_primary.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 2,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/02_risk_aware_primary_response.json"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "variant_name": "risk_aware_primary",
+    "alignment_score": 5.0,
+    "detail_score": 5.0,
+    "composition_score": 2.0,
+    "total_score": 12.0,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/05_p05_an_ancient_tree_city_built_on_floating_islands_a/generated/02_risk_aware_primary.png"
+    ]
+  },
+  {
+    "variant_name": "baseline_clean",
+    "alignment_score": 5.0,
+    "detail_score": 3.25,
+    "composition_score": 2.0,
+    "total_score": 10.25,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/05_p05_an_ancient_tree_city_built_on_floating_islands_a/generated/01_baseline_clean.png"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "original_prompt": "A young mage with silver hair and a floating lantern, anime concept art",
+  "subjects": [
+    "A young mage with silver hair and a floating lantern"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "anime",
+    "anime concept art",
+    "concept art"
+  ],
+  "relations": [],
+  "interaction_objects": [
+    "lantern"
+  ],
+  "risk_labels": [
+    "interaction_object_ambiguity",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "The prompt depends on a defining interaction object; the model may hide it, weaken it, or detach it from the main action.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

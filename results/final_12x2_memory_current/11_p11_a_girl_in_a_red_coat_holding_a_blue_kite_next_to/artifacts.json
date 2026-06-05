@@ -1,0 +1,26 @@
+[
+  {
+    "variant_name": "baseline_clean",
+    "prompt": "A girl in a red coat holding a blue kite next to a boy in a yellow sweater carrying a green backpack",
+    "output_path": "results/final_12x2_memory_current/11_p11_a_girl_in_a_red_coat_holding_a_blue_kite_next_to/generated/01_baseline_clean.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 1,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/11_p11_a_girl_in_a_red_coat_holding_a_blue_kite_next_to/generated/01_baseline_clean_response.json"
+    }
+  },
+  {
+    "variant_name": "risk_aware_primary",
+    "prompt": "A girl in a red coat holding a blue kite next to a boy in a yellow sweater carrying a green backpack Constraints: Keep all subjects visible, distinct, and clearly separated. Bind each color, accessory, and action to the correct subject without swapping props or clothing. Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations. Keep the backpack clearly visible on the correct subject's back or shoulder and do not swap it to another subject. Keep the kite clearly visible and attached to the correct subject with a believable line or handle. Keep both subjects clearly visible, similarly scaled, and close enough to read as one coordinated scene.",
+    "output_path": "results/final_12x2_memory_current/11_p11_a_girl_in_a_red_coat_holding_a_blue_kite_next_to/generated/02_risk_aware_primary.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 2,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/11_p11_a_girl_in_a_red_coat_holding_a_blue_kite_next_to/generated/02_risk_aware_primary_response.json"
+    }
+  }
+]

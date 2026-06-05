@@ -1,0 +1,66 @@
+[
+  {
+    "entry_id": "mem_indoor_rain_boundary",
+    "description": "Keep rain outside interior cafe scenes.",
+    "guidance": "Show rain outside the window or doorway and keep the indoor floor dry.",
+    "risk_labels": ["indoor_outdoor_boundary_ambiguity"],
+    "keywords": ["rain"],
+    "priority": 100
+  },
+  {
+    "entry_id": "mem_lunar_earth_scale",
+    "description": "Preserve realistic Earth scale in Moon-view scenes.",
+    "guidance": "Render Earth smaller and farther away, occupying only a limited part of the sky rather than dominating the whole scene.",
+    "risk_labels": ["celestial_scale_realism_error"],
+    "keywords": ["moon", "earth"],
+    "priority": 95
+  },
+  {
+    "entry_id": "mem_chessboard_realism",
+    "description": "Keep the chessboard realistic and readable.",
+    "guidance": "Show a standard physical chessboard between the players with clear squares and solid recognizable pieces, not glowing or holographic chess forms.",
+    "risk_labels": ["interaction_object_ambiguity"],
+    "interaction_objects": ["chess"],
+    "priority": 90
+  },
+  {
+    "entry_id": "mem_side_by_side_binding",
+    "description": "Preserve same-plane side-by-side layouts.",
+    "guidance": "Keep both subjects side by side on the same plane with similar scale.",
+    "risk_labels": ["multi_subject_confusion", "spatial_relation_ambiguity"],
+    "relations": ["beside"],
+    "priority": 85
+  },
+  {
+    "entry_id": "mem_next_to_binding",
+    "description": "Preserve readable two-subject layouts for next-to scenes.",
+    "guidance": "Keep both subjects clearly visible, similarly scaled, and close enough to read as one coordinated scene.",
+    "risk_labels": ["multi_subject_confusion", "spatial_relation_ambiguity"],
+    "relations": ["next to"],
+    "priority": 84
+  },
+  {
+    "entry_id": "mem_object_visibility_book",
+    "description": "Keep books visible in reading scenes.",
+    "guidance": "Keep the book clearly visible in the hands so the reading action is unmistakable.",
+    "risk_labels": ["interaction_object_ambiguity"],
+    "interaction_objects": ["book"],
+    "priority": 70
+  },
+  {
+    "entry_id": "mem_object_visibility_lantern",
+    "description": "Keep lanterns attached and luminous.",
+    "guidance": "Keep the lantern visibly attached to the correct subject and make its glow easy to read.",
+    "risk_labels": ["interaction_object_ambiguity"],
+    "interaction_objects": ["lantern"],
+    "priority": 70
+  },
+  {
+    "entry_id": "mem_object_visibility_umbrella",
+    "description": "Keep umbrellas attached to the correct subject.",
+    "guidance": "Keep the umbrella clearly held by the correct subject and large enough to read as functional rain protection.",
+    "risk_labels": ["interaction_object_ambiguity"],
+    "interaction_objects": ["umbrella"],
+    "priority": 70
+  }
+]

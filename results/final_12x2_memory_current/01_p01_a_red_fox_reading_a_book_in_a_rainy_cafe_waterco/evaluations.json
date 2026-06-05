@@ -1,0 +1,24 @@
+[
+  {
+    "variant_name": "risk_aware_primary",
+    "alignment_score": 5.0,
+    "detail_score": 5.0,
+    "composition_score": 2.0,
+    "total_score": 12.0,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/02_risk_aware_primary.png"
+    ]
+  },
+  {
+    "variant_name": "baseline_clean",
+    "alignment_score": 5.0,
+    "detail_score": 3.0,
+    "composition_score": 2.0,
+    "total_score": 10.0,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/01_p01_a_red_fox_reading_a_book_in_a_rainy_cafe_waterco/generated/01_baseline_clean.png"
+    ]
+  }
+]

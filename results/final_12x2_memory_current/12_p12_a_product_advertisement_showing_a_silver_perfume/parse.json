@@ -1,0 +1,35 @@
+{
+  "original_prompt": "A product advertisement showing a silver perfume bottle in the center, white flowers behind it, soft reflections on a marble table, luxury editorial style",
+  "subjects": [
+    "A product advertisement showing a silver perfume bottle in the center"
+  ],
+  "attributes": [
+    "soft reflections on a marble table"
+  ],
+  "environment": [
+    "white flowers behind it"
+  ],
+  "style": [
+    "advertisement",
+    "editorial",
+    "luxury",
+    "luxury editorial style"
+  ],
+  "relations": [
+    "behind",
+    "in the center"
+  ],
+  "interaction_objects": [],
+  "risk_labels": [
+    "spatial_relation_ambiguity",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "Explicit spatial relations detected; the model may distort relative positions.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

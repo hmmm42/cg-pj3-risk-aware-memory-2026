@@ -1,0 +1,40 @@
+[
+  {
+    "id": "p01",
+    "category": "detail_under_specification",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+    "expected_risks": [
+      "detail_under_specification",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p02",
+    "category": "multi_subject_spatial",
+    "prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p09",
+    "category": "character_design",
+    "prompt": "A young mage with silver hair and a floating lantern, anime concept art",
+    "expected_risks": [
+      "attribute_binding_error",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p11",
+    "category": "attribute_binding",
+    "prompt": "A girl in a red coat holding a blue kite next to a boy in a yellow sweater carrying a green backpack",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "attribute_binding_error",
+      "spatial_relation_ambiguity"
+    ]
+  }
+]

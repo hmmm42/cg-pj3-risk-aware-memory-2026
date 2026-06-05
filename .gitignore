@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.key
+Project3说明_2026.pptx
+~$*.pptx
+outputs/
+*_response.json

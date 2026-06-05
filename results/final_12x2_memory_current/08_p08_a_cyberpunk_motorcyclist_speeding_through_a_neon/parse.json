@@ -1,0 +1,21 @@
+{
+  "original_prompt": "A cyberpunk motorcyclist speeding through a neon city street during heavy rain",
+  "subjects": [
+    "A cyberpunk motorcyclist speeding through a neon city street during heavy rain"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [],
+  "relations": [],
+  "interaction_objects": [],
+  "risk_labels": [
+    "detail_under_specification"
+  ],
+  "risk_details": [
+    "The prompt may be too compact for stable generation and could benefit from explicit scene details."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

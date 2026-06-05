@@ -1,0 +1,28 @@
+[
+  {
+    "entry_id": "mem_indoor_rain_boundary",
+    "description": "Keep rain outside interior cafe scenes.",
+    "guidance": "Show rain outside the window or doorway and keep the indoor floor dry.",
+    "reason": "risk labels matched: indoor_outdoor_boundary_ambiguity; keywords matched: rain",
+    "priority": 100,
+    "risk_labels": [
+      "indoor_outdoor_boundary_ambiguity"
+    ],
+    "interaction_objects": [],
+    "relations": []
+  },
+  {
+    "entry_id": "mem_object_visibility_book",
+    "description": "Keep books visible in reading scenes.",
+    "guidance": "Keep the book clearly visible in the hands so the reading action is unmistakable.",
+    "reason": "risk labels matched: interaction_object_ambiguity; interaction objects matched: book",
+    "priority": 70,
+    "risk_labels": [
+      "interaction_object_ambiguity"
+    ],
+    "interaction_objects": [
+      "book"
+    ],
+    "relations": []
+  }
+]

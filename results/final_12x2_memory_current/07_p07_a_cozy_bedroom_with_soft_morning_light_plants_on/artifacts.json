@@ -1,0 +1,26 @@
+[
+  {
+    "variant_name": "baseline_clean",
+    "prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi",
+    "output_path": "results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/01_baseline_clean.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 1,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/01_baseline_clean_response.json"
+    }
+  },
+  {
+    "variant_name": "risk_aware_primary",
+    "prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi Constraints: Add a few concrete details while keeping the original scene intact.",
+    "output_path": "results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/02_risk_aware_primary.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 2,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/02_risk_aware_primary_response.json"
+    }
+  }
+]

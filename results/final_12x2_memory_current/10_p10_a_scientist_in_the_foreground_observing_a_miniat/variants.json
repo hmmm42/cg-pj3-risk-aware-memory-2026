@@ -1,0 +1,22 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A scientist in the foreground observing a miniature solar system inside a glass sphere on the desk, realistic style",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A scientist in the foreground observing a miniature solar system inside a glass sphere on the desk, realistic style Constraints: Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations. Preserve the requested style without sacrificing subject identity or scene fidelity. Keep the sphere clearly visible and structurally believable, with the observed content inside it rather than floating separately.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: interaction_object_ambiguity, spatial_relation_ambiguity, style_content_conflict.",
+    "target_risks": [
+      "interaction_object_ambiguity",
+      "spatial_relation_ambiguity",
+      "style_content_conflict"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": []
+  }
+]

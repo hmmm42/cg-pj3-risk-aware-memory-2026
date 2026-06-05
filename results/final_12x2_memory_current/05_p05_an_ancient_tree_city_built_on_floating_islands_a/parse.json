@@ -1,0 +1,28 @@
+{
+  "original_prompt": "An ancient tree city built on floating islands above the clouds, detailed fantasy art",
+  "subjects": [
+    "An ancient tree city built on floating islands above the clouds"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "detailed fantasy art",
+    "fantasy"
+  ],
+  "relations": [
+    "above"
+  ],
+  "interaction_objects": [],
+  "risk_labels": [
+    "spatial_relation_ambiguity",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "Explicit spatial relations detected; the model may distort relative positions.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

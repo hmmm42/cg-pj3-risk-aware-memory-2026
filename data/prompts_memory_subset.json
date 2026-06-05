@@ -1,0 +1,59 @@
+[
+  {
+    "id": "p01",
+    "category": "detail_under_specification",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+    "expected_risks": [
+      "detail_under_specification",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p02",
+    "category": "multi_subject_spatial",
+    "prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p04",
+    "category": "attribute_binding",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses",
+    "expected_risks": [
+      "attribute_binding_error",
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity"
+    ]
+  },
+  {
+    "id": "p09",
+    "category": "character_design",
+    "prompt": "A young mage with silver hair and a floating lantern, anime concept art",
+    "expected_risks": [
+      "attribute_binding_error",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p11",
+    "category": "attribute_binding",
+    "prompt": "A girl in a red coat holding a blue kite next to a boy in a yellow sweater carrying a green backpack",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "attribute_binding_error",
+      "spatial_relation_ambiguity"
+    ]
+  },
+  {
+    "id": "p12",
+    "category": "layout_sensitive",
+    "prompt": "A product advertisement showing a silver perfume bottle in the center, white flowers behind it, soft reflections on a marble table, luxury editorial style",
+    "expected_risks": [
+      "spatial_relation_ambiguity",
+      "style_content_conflict"
+    ]
+  }
+]

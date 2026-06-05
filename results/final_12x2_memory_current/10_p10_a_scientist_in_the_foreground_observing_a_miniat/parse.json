@@ -1,0 +1,34 @@
+{
+  "original_prompt": "A scientist in the foreground observing a miniature solar system inside a glass sphere on the desk, realistic style",
+  "subjects": [
+    "A scientist in the foreground observing a miniature solar system inside a glass sphere on the desk"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "realistic",
+    "realistic style"
+  ],
+  "relations": [
+    "foreground",
+    "in the foreground",
+    "inside"
+  ],
+  "interaction_objects": [
+    "sphere"
+  ],
+  "risk_labels": [
+    "interaction_object_ambiguity",
+    "spatial_relation_ambiguity",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "The prompt depends on a defining interaction object; the model may hide it, weaken it, or detach it from the main action.",
+    "Explicit spatial relations detected; the model may distort relative positions.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

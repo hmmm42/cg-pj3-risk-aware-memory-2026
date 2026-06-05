@@ -1,0 +1,17 @@
+[
+  {
+    "entry_id": "mem_next_to_binding",
+    "description": "Preserve readable two-subject layouts for next-to scenes.",
+    "guidance": "Keep both subjects clearly visible, similarly scaled, and close enough to read as one coordinated scene.",
+    "reason": "risk labels matched: multi_subject_confusion, spatial_relation_ambiguity; relations matched: next to",
+    "priority": 84,
+    "risk_labels": [
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity"
+    ],
+    "interaction_objects": [],
+    "relations": [
+      "next to"
+    ]
+  }
+]

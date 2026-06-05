@@ -1,0 +1,20 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves Constraints: Preserve the requested style without sacrificing subject identity or scene fidelity.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: style_content_conflict.",
+    "target_risks": [
+      "style_content_conflict"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": []
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "original_prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+  "subjects": [
+    "A red fox reading a book in a rainy cafe"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "illustration",
+    "watercolor",
+    "watercolor illustration"
+  ],
+  "relations": [],
+  "interaction_objects": [
+    "book"
+  ],
+  "risk_labels": [
+    "interaction_object_ambiguity",
+    "indoor_outdoor_boundary_ambiguity",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "The prompt depends on a defining interaction object; the model may hide it, weaken it, or detach it from the main action.",
+    "Indoor scene words and weather words appear together; the model may place rain, snow, or water effects inside the room.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "entry_id": "mem_object_visibility_lantern",
+    "description": "Keep lanterns attached and luminous.",
+    "guidance": "Keep the lantern visibly attached to the correct subject and make its glow easy to read.",
+    "reason": "risk labels matched: interaction_object_ambiguity; interaction objects matched: lantern",
+    "priority": 70,
+    "risk_labels": [
+      "interaction_object_ambiguity"
+    ],
+    "interaction_objects": [
+      "lantern"
+    ],
+    "relations": []
+  }
+]

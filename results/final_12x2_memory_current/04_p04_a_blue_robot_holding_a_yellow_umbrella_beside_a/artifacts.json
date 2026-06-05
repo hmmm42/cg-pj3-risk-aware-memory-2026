@@ -1,0 +1,26 @@
+[
+  {
+    "variant_name": "baseline_clean",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses",
+    "output_path": "results/final_12x2_memory_current/04_p04_a_blue_robot_holding_a_yellow_umbrella_beside_a/generated/01_baseline_clean.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 1,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/04_p04_a_blue_robot_holding_a_yellow_umbrella_beside_a/generated/01_baseline_clean_response.json"
+    }
+  },
+  {
+    "variant_name": "risk_aware_primary",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses Constraints: Keep all subjects visible, distinct, and clearly separated. Bind each color, accessory, and action to the correct subject without swapping props or clothing. Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations. Keep the glasses clearly visible on the correct subject's face and do not drop or relocate them. Keep both subjects side by side on the same plane with similar scale. Keep the umbrella clearly held by the correct subject and large enough to read as functional rain protection.",
+    "output_path": "results/final_12x2_memory_current/04_p04_a_blue_robot_holding_a_yellow_umbrella_beside_a/generated/02_risk_aware_primary.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 2,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/04_p04_a_blue_robot_holding_a_yellow_umbrella_beside_a/generated/02_risk_aware_primary_response.json"
+    }
+  }
+]

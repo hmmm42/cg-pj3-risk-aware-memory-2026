@@ -1,0 +1,28 @@
+[
+  {
+    "entry_id": "mem_lunar_earth_scale",
+    "description": "Preserve realistic Earth scale in Moon-view scenes.",
+    "guidance": "Render Earth smaller and farther away, occupying only a limited part of the sky rather than dominating the whole scene.",
+    "reason": "risk labels matched: celestial_scale_realism_error; keywords matched: moon, earth",
+    "priority": 95,
+    "risk_labels": [
+      "celestial_scale_realism_error"
+    ],
+    "interaction_objects": [],
+    "relations": []
+  },
+  {
+    "entry_id": "mem_chessboard_realism",
+    "description": "Keep the chessboard realistic and readable.",
+    "guidance": "Show a standard physical chessboard between the players with clear squares and solid recognizable pieces, not glowing or holographic chess forms.",
+    "reason": "risk labels matched: interaction_object_ambiguity; interaction objects matched: chess",
+    "priority": 90,
+    "risk_labels": [
+      "interaction_object_ambiguity"
+    ],
+    "interaction_objects": [
+      "chess"
+    ],
+    "relations": []
+  }
+]

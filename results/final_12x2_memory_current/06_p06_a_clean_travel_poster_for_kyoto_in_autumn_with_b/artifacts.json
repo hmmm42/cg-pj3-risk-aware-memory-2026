@@ -1,0 +1,26 @@
+[
+  {
+    "variant_name": "baseline_clean",
+    "prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves",
+    "output_path": "results/final_12x2_memory_current/06_p06_a_clean_travel_poster_for_kyoto_in_autumn_with_b/generated/01_baseline_clean.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 1,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/06_p06_a_clean_travel_poster_for_kyoto_in_autumn_with_b/generated/01_baseline_clean_response.json"
+    }
+  },
+  {
+    "variant_name": "risk_aware_primary",
+    "prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves Constraints: Preserve the requested style without sacrificing subject identity or scene fidelity.",
+    "output_path": "results/final_12x2_memory_current/06_p06_a_clean_travel_poster_for_kyoto_in_autumn_with_b/generated/02_risk_aware_primary.png",
+    "metadata": {
+      "mode": "ark",
+      "index": 2,
+      "model": "doubao-seedream-5-0-260128",
+      "size": "2048x2048",
+      "response_path": "results/final_12x2_memory_current/06_p06_a_clean_travel_poster_for_kyoto_in_autumn_with_b/generated/02_risk_aware_primary_response.json"
+    }
+  }
+]

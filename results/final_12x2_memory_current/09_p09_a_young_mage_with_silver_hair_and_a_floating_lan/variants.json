@@ -1,0 +1,23 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A young mage with silver hair and a floating lantern, anime concept art",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A young mage with silver hair and a floating lantern, anime concept art Constraints: Preserve the requested style without sacrificing subject identity or scene fidelity. Keep the lantern visibly attached to the correct subject and make its glow easy to read.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: interaction_object_ambiguity, style_content_conflict.",
+    "target_risks": [
+      "interaction_object_ambiguity",
+      "style_content_conflict"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": [
+      "mem_object_visibility_lantern"
+    ]
+  }
+]

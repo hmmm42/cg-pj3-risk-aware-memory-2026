@@ -1,0 +1,36 @@
+{
+  "original_prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting",
+  "subjects": [
+    "Two astronauts playing chess on the moon under a glowing Earth"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "cinematic",
+    "cinematic lighting"
+  ],
+  "relations": [
+    "under"
+  ],
+  "interaction_objects": [
+    "chess"
+  ],
+  "risk_labels": [
+    "multi_subject_confusion",
+    "interaction_object_ambiguity",
+    "spatial_relation_ambiguity",
+    "celestial_scale_realism_error",
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "Multiple entities or coordination cues detected; the model may merge subjects or omit one.",
+    "The prompt depends on a defining interaction object; the model may hide it, weaken it, or detach it from the main action.",
+    "Explicit spatial relations detected; the model may distort relative positions.",
+    "The prompt includes celestial viewing geometry; the model may exaggerate the size, distance, or placement of planets in the sky.",
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

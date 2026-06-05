@@ -1,0 +1,20 @@
+{
+  "original_prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi",
+  "subjects": [
+    "A cozy bedroom with soft morning light"
+  ],
+  "attributes": [
+    "plants on the window",
+    "and a sleeping corgi"
+  ],
+  "environment": [],
+  "style": [],
+  "relations": [],
+  "interaction_objects": [],
+  "risk_labels": [],
+  "risk_details": [],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

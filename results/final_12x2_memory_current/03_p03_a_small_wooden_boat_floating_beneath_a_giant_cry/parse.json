@@ -1,0 +1,23 @@
+{
+  "original_prompt": "A small wooden boat floating beneath a giant crystal arch in a misty lake",
+  "subjects": [
+    "A small wooden boat floating beneath a giant crystal arch in a misty lake"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [],
+  "relations": [
+    "beneath"
+  ],
+  "interaction_objects": [],
+  "risk_labels": [
+    "spatial_relation_ambiguity"
+  ],
+  "risk_details": [
+    "Explicit spatial relations detected; the model may distort relative positions."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

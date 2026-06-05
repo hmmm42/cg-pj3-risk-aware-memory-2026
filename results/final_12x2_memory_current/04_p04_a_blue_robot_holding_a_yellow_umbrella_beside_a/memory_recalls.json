@@ -1,0 +1,31 @@
+[
+  {
+    "entry_id": "mem_side_by_side_binding",
+    "description": "Preserve same-plane side-by-side layouts.",
+    "guidance": "Keep both subjects side by side on the same plane with similar scale.",
+    "reason": "risk labels matched: multi_subject_confusion, spatial_relation_ambiguity; relations matched: beside",
+    "priority": 85,
+    "risk_labels": [
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity"
+    ],
+    "interaction_objects": [],
+    "relations": [
+      "beside"
+    ]
+  },
+  {
+    "entry_id": "mem_object_visibility_umbrella",
+    "description": "Keep umbrellas attached to the correct subject.",
+    "guidance": "Keep the umbrella clearly held by the correct subject and large enough to read as functional rain protection.",
+    "reason": "risk labels matched: interaction_object_ambiguity; interaction objects matched: umbrella",
+    "priority": 70,
+    "risk_labels": [
+      "interaction_object_ambiguity"
+    ],
+    "interaction_objects": [
+      "umbrella"
+    ],
+    "relations": []
+  }
+]

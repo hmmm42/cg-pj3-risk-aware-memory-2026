@@ -1,0 +1,25 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration Constraints: Keep weather outside indoor spaces unless the prompt explicitly asks for indoor rain or water. Preserve the requested style without sacrificing subject identity or scene fidelity. Show rain outside the window or doorway and keep the indoor floor dry. Keep the book clearly visible in the hands so the reading action is unmistakable.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: interaction_object_ambiguity, indoor_outdoor_boundary_ambiguity, style_content_conflict.",
+    "target_risks": [
+      "interaction_object_ambiguity",
+      "indoor_outdoor_boundary_ambiguity",
+      "style_content_conflict"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": [
+      "mem_indoor_rain_boundary",
+      "mem_object_visibility_book"
+    ]
+  }
+]

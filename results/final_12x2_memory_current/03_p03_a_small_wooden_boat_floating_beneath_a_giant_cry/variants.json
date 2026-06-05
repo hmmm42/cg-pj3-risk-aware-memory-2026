@@ -1,0 +1,20 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "A small wooden boat floating beneath a giant crystal arch in a misty lake",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "A small wooden boat floating beneath a giant crystal arch in a misty lake Constraints: Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: spatial_relation_ambiguity.",
+    "target_risks": [
+      "spatial_relation_ambiguity"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": []
+  }
+]

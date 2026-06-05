@@ -1,0 +1,113 @@
+[
+  {
+    "id": "p01",
+    "category": "detail_under_specification",
+    "prompt": "A red fox reading a book in a rainy cafe, watercolor illustration",
+    "expected_risks": [
+      "detail_under_specification",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p02",
+    "category": "multi_subject_spatial",
+    "prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p03",
+    "category": "spatial_relation",
+    "prompt": "A small wooden boat floating beneath a giant crystal arch in a misty lake",
+    "expected_risks": [
+      "spatial_relation_ambiguity",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p04",
+    "category": "attribute_binding",
+    "prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses",
+    "expected_risks": [
+      "attribute_binding_error",
+      "multi_subject_confusion",
+      "spatial_relation_ambiguity"
+    ]
+  },
+  {
+    "id": "p05",
+    "category": "style_content_conflict",
+    "prompt": "An ancient tree city built on floating islands above the clouds, detailed fantasy art",
+    "expected_risks": [
+      "spatial_relation_ambiguity",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p06",
+    "category": "poster_like",
+    "prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves",
+    "expected_risks": [
+      "style_content_conflict",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p07",
+    "category": "indoor_scene",
+    "prompt": "A cozy bedroom with soft morning light, plants on the window, and a sleeping corgi",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "detail_under_specification"
+    ]
+  },
+  {
+    "id": "p08",
+    "category": "action_scene",
+    "prompt": "A cyberpunk motorcyclist speeding through a neon city street during heavy rain",
+    "expected_risks": [
+      "detail_under_specification",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p09",
+    "category": "character_design",
+    "prompt": "A young mage with silver hair and a floating lantern, anime concept art",
+    "expected_risks": [
+      "attribute_binding_error",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p10",
+    "category": "complex_composition",
+    "prompt": "A scientist in the foreground observing a miniature solar system inside a glass sphere on the desk, realistic style",
+    "expected_risks": [
+      "spatial_relation_ambiguity",
+      "style_content_conflict"
+    ]
+  },
+  {
+    "id": "p11",
+    "category": "attribute_binding",
+    "prompt": "A girl in a red coat holding a blue kite next to a boy in a yellow sweater carrying a green backpack",
+    "expected_risks": [
+      "multi_subject_confusion",
+      "attribute_binding_error",
+      "spatial_relation_ambiguity"
+    ]
+  },
+  {
+    "id": "p12",
+    "category": "layout_sensitive",
+    "prompt": "A product advertisement showing a silver perfume bottle in the center, white flowers behind it, soft reflections on a marble table, luxury editorial style",
+    "expected_risks": [
+      "spatial_relation_ambiguity",
+      "style_content_conflict"
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "variant_name": "risk_aware_primary",
+    "alignment_score": 5.0,
+    "detail_score": 4.88,
+    "composition_score": 2.0,
+    "total_score": 11.88,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/02_risk_aware_primary.png"
+    ]
+  },
+  {
+    "variant_name": "baseline_clean",
+    "alignment_score": 5.0,
+    "detail_score": 3.38,
+    "composition_score": 2.0,
+    "total_score": 10.38,
+    "notes": [
+      "Mock evaluator score.",
+      "Artifact saved at: results/final_12x2_memory_current/07_p07_a_cozy_bedroom_with_soft_morning_light_plants_on/generated/01_baseline_clean.png"
+    ]
+  }
+]

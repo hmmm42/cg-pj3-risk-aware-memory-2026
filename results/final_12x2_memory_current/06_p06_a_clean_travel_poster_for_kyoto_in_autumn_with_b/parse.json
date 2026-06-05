@@ -1,0 +1,24 @@
+{
+  "original_prompt": "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves",
+  "subjects": [
+    "A clean travel poster for Kyoto in autumn with bold typography and warm orange leaves"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [
+    "poster",
+    "typography"
+  ],
+  "relations": [],
+  "interaction_objects": [],
+  "risk_labels": [
+    "style_content_conflict"
+  ],
+  "risk_details": [
+    "The prompt mixes strong style terms with substantial scene content; style may overpower semantic fidelity."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

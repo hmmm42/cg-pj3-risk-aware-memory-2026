@@ -1,0 +1,32 @@
+{
+  "original_prompt": "A blue robot holding a yellow umbrella beside a white cat wearing green glasses",
+  "subjects": [
+    "A blue robot holding a yellow umbrella beside a white cat wearing green glasses"
+  ],
+  "attributes": [],
+  "environment": [],
+  "style": [],
+  "relations": [
+    "beside"
+  ],
+  "interaction_objects": [
+    "glasses",
+    "umbrella"
+  ],
+  "risk_labels": [
+    "multi_subject_confusion",
+    "attribute_binding_error",
+    "interaction_object_ambiguity",
+    "spatial_relation_ambiguity"
+  ],
+  "risk_details": [
+    "Multiple entities or coordination cues detected; the model may merge subjects or omit one.",
+    "Multiple attributes, colors, or attachment cues detected; the model may bind details to the wrong subject.",
+    "The prompt depends on a defining interaction object; the model may hide it, weaken it, or detach it from the main action.",
+    "Explicit spatial relations detected; the model may distort relative positions."
+  ],
+  "notes": [
+    "Heuristic parser placeholder. Replace with an LLM-backed structured parser later.",
+    "Risk labels are currently rule-based and are intended to guide prompt rewriting."
+  ]
+}

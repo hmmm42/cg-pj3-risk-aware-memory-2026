@@ -1,0 +1,27 @@
+[
+  {
+    "name": "baseline_clean",
+    "prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting",
+    "rationale": "Keep the original prompt as the direct baseline.",
+    "target_risks": [],
+    "strategy": "baseline",
+    "memory_hits": []
+  },
+  {
+    "name": "risk_aware_primary",
+    "prompt": "Two astronauts playing chess on the moon under a glowing Earth, cinematic lighting Constraints: Keep all subjects visible, distinct, and clearly separated. Preserve the intended spatial layout, especially side-by-side, front/back, and inside/outside relations. Keep celestial scale physically plausible; for Moon scenes, Earth should appear distant and not dominate the sky. Render a realistic chessboard between the players with recognizable chess pieces arranged on clear alternating squares. Do not replace the board with an abstract glowing interface. Render Earth smaller and farther away, occupying only a limited part of the sky rather than dominating the whole scene. Show a standard physical chessboard between the players with clear squares and solid recognizable pieces, not glowing or holographic chess forms.",
+    "rationale": "Apply risk-aware prompt restructuring to reduce likely failure modes: multi_subject_confusion, interaction_object_ambiguity, spatial_relation_ambiguity, celestial_scale_realism_error, style_content_conflict.",
+    "target_risks": [
+      "multi_subject_confusion",
+      "interaction_object_ambiguity",
+      "spatial_relation_ambiguity",
+      "celestial_scale_realism_error",
+      "style_content_conflict"
+    ],
+    "strategy": "risk_aware_primary",
+    "memory_hits": [
+      "mem_lunar_earth_scale",
+      "mem_chessboard_realism"
+    ]
+  }
+]
